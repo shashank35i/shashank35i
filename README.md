@@ -29,8 +29,8 @@
       <sub>GPS ingestion,<br />3 Docker replicas</sub>
     </td>
     <td align="center" width="25%">
-      <h2>249 → 180 ms</h2>
-      <sub>p95 latency<br />after scaling out</sub>
+      <h2>6.4 → 1.9 s</h2>
+      <sub>p95 ingest latency,<br />1 → 3 replicas</sub>
     </td>
     <td align="center" width="25%">
       <h2>82%</h2>
@@ -55,7 +55,7 @@
       <ul>
         <li>10-service platform with pessimistic row locks and idempotency keys for correct bookings</li>
         <li>Transactional outbox for reliable event publishing</li>
-        <li>GPS ingestion scaled to 3 replicas: 119 → 327 req/s, p95 249 → 180 ms</li>
+        <li>GPS ingestion 1 → 3 replicas at fixed load: 119 → 327 req/s, p95 6.4 → 1.9 s, zero errors</li>
       </ul>
     </td>
     <td width="50%" valign="top">
