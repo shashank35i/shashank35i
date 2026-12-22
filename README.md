@@ -26,11 +26,11 @@
   <tr>
     <td align="center" width="25%">
       <h2>221 req/s</h2>
-      <sub>GPS ingestion,<br />1 instance · 0% errors</sub>
+      <sub>4.55× load (100→500 thr),<br />0% errors · single instance</sub>
     </td>
     <td align="center" width="25%">
-      <h2>0 / 1,000</h2>
-      <sub>double-wins or 500s,<br />accept vs decline race</sub>
+      <h2>100 → 2</h2>
+      <sub>Keycloak burst warnings,<br />single-flight token cache</sub>
     </td>
     <td align="center" width="25%">
       <h2>82%</h2>
@@ -55,7 +55,7 @@
       <ul>
         <li>10-service platform with pessimistic row locks and idempotency keys for correct bookings</li>
         <li>Transactional outbox for reliable event publishing</li>
-        <li>Single-instance GPS ingestion: 221 req/s at 500 threads, 0% errors (CPU-bound, JTL-backed)</li>
+        <li>GPS ingestion scaled 48.6 → 221.3 req/s (4.55×) across 100 → 500 threads, 0% errors (CPU-bound, JTL-backed)</li>
       </ul>
     </td>
     <td width="50%" valign="top">
