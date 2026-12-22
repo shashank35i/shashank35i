@@ -25,12 +25,12 @@
 <table align="center" width="100%">
   <tr>
     <td align="center" width="25%">
-      <h2>119 → 327</h2>
-      <sub>req/s GPS ingestion,<br />1 → 3 replicas · 0 errors</sub>
+      <h2>221 req/s</h2>
+      <sub>1-instance GPS ingest,<br />0% errors · JTL-backed</sub>
     </td>
     <td align="center" width="25%">
-      <h2>2.75×</h2>
-      <sub>throughput, 1 → 3 replicas<br />(run-note; JTL not kept)</sub>
+      <h2>327 req/s</h2>
+      <sub>3 Docker replicas · 0 errors<br />(run-note; JTL not kept)</sub>
     </td>
     <td align="center" width="25%">
       <h2>82%</h2>
@@ -55,7 +55,7 @@
       <ul>
         <li>10-service platform with pessimistic row locks and idempotency keys for correct bookings</li>
         <li>Transactional outbox for reliable event publishing</li>
-        <li>GPS ingestion scaled 1 → 3 Docker replicas: 119 → 327 req/s (2.75×), 0 errors (run-note; JTL not retained)</li>
+        <li>GPS ingestion: 221 req/s on 1 instance (JTL-backed); 327 req/s across 3 Docker replicas (0 errors, run-note)</li>
       </ul>
     </td>
     <td width="50%" valign="top">
