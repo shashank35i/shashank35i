@@ -25,12 +25,12 @@
 <table align="center" width="100%">
   <tr>
     <td align="center" width="25%">
-      <h2>327 req/s</h2>
-      <sub>GPS ingestion,<br />3 Docker replicas</sub>
+      <h2>221 req/s</h2>
+      <sub>GPS ingestion,<br />1 instance · 0% errors</sub>
     </td>
     <td align="center" width="25%">
-      <h2>6.4 → 1.9 s</h2>
-      <sub>p95 ingest latency,<br />1 → 3 replicas</sub>
+      <h2>0 / 1,000</h2>
+      <sub>double-wins or 500s,<br />accept vs decline race</sub>
     </td>
     <td align="center" width="25%">
       <h2>82%</h2>
@@ -55,7 +55,7 @@
       <ul>
         <li>10-service platform with pessimistic row locks and idempotency keys for correct bookings</li>
         <li>Transactional outbox for reliable event publishing</li>
-        <li>GPS ingestion 1 → 3 replicas at fixed load: 119 → 327 req/s, p95 6.4 → 1.9 s, zero errors</li>
+        <li>Single-instance GPS ingestion: 221 req/s at 500 threads, 0% errors (CPU-bound, JTL-backed)</li>
       </ul>
     </td>
     <td width="50%" valign="top">
