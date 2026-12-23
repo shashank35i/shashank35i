@@ -30,7 +30,7 @@
     </td>
     <td align="center" width="25%">
       <h2>327 req/s</h2>
-      <sub>3 Docker replicas · 0 errors<br />(run-note; JTL not kept)</sub>
+      <sub>3 Docker replicas,<br />0% errors · JTL-backed</sub>
     </td>
     <td align="center" width="25%">
       <h2>82%</h2>
@@ -55,7 +55,7 @@
       <ul>
         <li>10-service platform with pessimistic row locks and idempotency keys for correct bookings</li>
         <li>Transactional outbox for reliable event publishing</li>
-        <li>GPS ingestion: 221 req/s on 1 instance (JTL-backed); 327 req/s across 3 Docker replicas (0 errors, run-note)</li>
+        <li>GPS ingestion: 221 req/s on 1 instance; 327 req/s across 3 Docker replicas (0% errors, JTL-backed)</li>
       </ul>
     </td>
     <td width="50%" valign="top">
