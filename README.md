@@ -37,7 +37,7 @@
       <sub>lower dashboard latency<br />Redis cache-aside</sub>
     </td>
     <td align="center" width="25%">
-      <h2>Top 1%</h2>
+      <h2>Top 0.7%</h2>
       <sub>LeetCode Weekly 519<br />rank 272 / 41,784</sub>
     </td>
   </tr>
@@ -63,7 +63,7 @@
       <sub>Java · Spring Boot · Kafka · Redis · MySQL · Gemini API · AWS · Docker</sub>
       <ul>
         <li>Kafka + transactional MySQL outbox with WebSocket/STOMP real-time updates</li>
-        <li>Redis cache-aside cut dashboard latency by 82%</li>
+        <li>Redis cache-aside cut dashboard latency 82% (142 → 26 ms) and MySQL reads 87% (2,301 → 301)</li>
         <li>GitHub Actions CI/CD, deployed on AWS</li>
       </ul>
     </td>
@@ -76,7 +76,7 @@
 
 **Software Engineer Intern · 9X IT Solutions** <sub>Oct 2025 – Mar 2026</sub>
 
-- Cut admin dashboard payloads by 23% with DTO projections; ~25% lower latency with pagination
+- DTO projections cut dashboard payloads by 23% (18.64 → 14.35 KB); combined 10k-record JMeter run: 25% lower avg latency (320 → 240 ms) and +20% throughput (125 → 150 req/s)
 - Migrated session auth to stateless JWT; centralized RBAC across 3 controllers
 
 ---
